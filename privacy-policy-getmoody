@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GetMoody — Privacy Policy</title>
+    <style>
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+          Arial, sans-serif;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 2rem 1.5rem;
+        color: #1c1c1e;
+        line-height: 1.7;
+      }
+      h1 {
+        font-size: 2rem;
+        margin-bottom: 0.25rem;
+      }
+      h2 {
+        font-size: 1.4rem;
+        margin-top: 2.5rem;
+        border-bottom: 1px solid #e5e5ea;
+        padding-bottom: 0.4rem;
+      }
+      h3 {
+        font-size: 1.15rem;
+        margin-top: 1.75rem;
+      }
+      p,
+      li {
+        font-size: 0.95rem;
+      }
+      ul {
+        padding-left: 1.5rem;
+      }
+      li {
+        margin-bottom: 0.5rem;
+      }
+      a {
+        color: #c1272d;
+      }
+      .last-updated {
+        color: #8e8e93;
+        font-size: 0.9rem;
+        margin-bottom: 1.5rem;
+      }
+      .callout {
+        background: #f5f5f7;
+        border-left: 3px solid #c1272d;
+        padding: 0.75rem 1.25rem;
+        margin: 1.5rem 0;
+        border-radius: 0 6px 6px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Privacy Policy</h1>
+    <p class="last-updated">GetMoody · Last updated: 9 August 2026</p>
+
+    <p>
+      This Privacy Policy describes Our policies and procedures on the
+      collection, use, and disclosure of Your information when You use the
+      Service and tells You about Your privacy rights and how the law protects
+      You.
+    </p>
+
+    <p>
+      GetMoody asks You one question a day — whether You are happy or sad — and
+      shows Your answer to the people You have connected with. It requires an
+      account, and it is a social application: some of what You provide is shown
+      to other people by design. This policy describes exactly what, and to
+      whom.
+    </p>
+
+    <h2>Interpretation and Definitions</h2>
+
+    <h3>Interpretation</h3>
+
+    <p>
+      The words whose initial letters are capitalized have meanings defined
+      under the following conditions. The following definitions shall have the
+      same meaning regardless of whether they appear in singular or in plural.
+    </p>
+
+    <h3>Definitions</h3>
+
+    <p>For the purposes of this Privacy Policy:</p>
+
+    <ul>
+      <li>
+        <strong>Application</strong> refers to GetMoody, the mobile application
+        provided by the Company.
+      </li>
+      <li>
+        <strong>Company</strong> (referred to as either "the Company", "We",
+        "Us" or "Our" in this Privacy Policy) refers to Wynyard Grove Labs.
+      </li>
+      <li><strong>Country</strong> refers to: United Kingdom</li>
+      <li>
+        <strong>Circle</strong> means the people You have individually connected
+        with in the Application, each of whom accepted a request.
+      </li>
+      <li>
+        <strong>Group</strong> means a space in the Application that You and
+        others join using an invite code.
+      </li>
+      <li>
+        <strong>Device</strong> means any device that can access the Service
+        such as a cell phone or a digital tablet.
+      </li>
+      <li>
+        <strong>Personal Data</strong> is any information that relates to an
+        identified or identifiable individual.
+      </li>
+      <li><strong>Service</strong> refers to the Application.</li>
+      <li>
+        <strong>Service Provider</strong> means any natural or legal person who
+        processes data on behalf of the Company to facilitate or improve the
+        Service.
+      </li>
+      <li>
+        <strong>You</strong> means the individual accessing or using the
+        Service.
+      </li>
+    </ul>
+
+    <h2>Collecting and Using Your Data</h2>
+
+    <h3>Types of Data Collected</h3>
+
+    <p>Creating an account is required to use the Application. We store:</p>
+
+    <ul>
+      <li>
+        <strong>Your email address and password.</strong> Held by Our
+        authentication provider. Passwords are stored hashed and are never
+        visible to Us.
+      </li>
+      <li>
+        <strong>Your username and display name</strong>, which You choose, and
+        which are visible to other people as described below.
+      </li>
+      <li>
+        <strong>Your daily mood</strong> — happy or sad — and the date it was
+        recorded, together with one record per day You have answered.
+      </li>
+      <li>
+        <strong>Your connections</strong>: the Groups You belong to and the
+        people in Your Circle.
+      </li>
+      <li>
+        <strong>Nudges</strong> You send or receive, and any accounts You have
+        blocked.
+      </li>
+    </ul>
+
+    <p>
+      Preferences such as reminder time, appearance and haptic feedback are held
+      only on Your Device and are never sent to Us. Reminders are scheduled
+      locally by Your Device; We do not send push notifications.
+    </p>
+
+    <h3>Use of Your Data</h3>
+
+    <p>
+      Your data is used to operate the Application and for nothing else. Moods
+      are shown to the people You are connected to, and Your account details
+      identify You to the people You choose to connect with. We do not use Your
+      data for advertising, profiling or analytics. The Application contains no
+      advertising and no third-party analytics or tracking software.
+    </p>
+
+    <h2>Who Can See Your Mood</h2>
+
+    <div class="callout">
+      <p>
+        Your mood is visible only to people who share a Group with You, or who
+        are in Your Circle. Nobody else can see it, and there is no public
+        profile.
+      </p>
+    </div>
+
+    <p>
+      You can turn off mood sharing at any time in Settings. While it is off,
+      You appear to others exactly as someone who has not answered that day.
+    </p>
+
+    <p>
+      Blocking someone hides You and them from each other entirely, including
+      within any Group You both belong to. A blocked person cannot find You in
+      search, send You a request, or contact You through the Application.
+    </p>
+
+    <p>
+      These rules are enforced by the database itself, not only by the
+      Application, so they apply however the Service is accessed.
+    </p>
+
+    <h2>Retention and Deleting Your Data</h2>
+
+    <p>
+      We keep Your data for as long as Your account exists. You can delete Your
+      account at any time from Settings within the Application. Doing so
+      permanently removes Your profile, Your moods and mood history, Your Circle
+      connections, Your Group memberships, and any nudges and blocks associated
+      with You. This cannot be undone.
+    </p>
+
+    <p>
+      Groups You created are not deleted with Your account; they continue to
+      exist for their remaining members.
+    </p>
+
+    <h2>Third-Party Services</h2>
+
+    <p>
+      The Application uses <strong>Supabase</strong> to provide its database,
+      authentication and hosting. Your data is stored there on Our behalf as a
+      Service Provider. Supabase's privacy policy is available at
+      <a href="https://supabase.com/privacy">https://supabase.com/privacy</a>.
+    </p>
+
+    <p>
+      The Application includes no advertising networks, no analytics services,
+      and no other third-party software development kits.
+    </p>
+
+    <h2>Sharing of Your Data</h2>
+
+    <p>
+      We do not sell, trade, or share user data with any third parties except
+      the infrastructure provider described above, which is required to operate
+      the Service. We do not share data with advertisers, data brokers, or any
+      other parties.
+    </p>
+
+    <p>
+      We may disclose data if required to do so by law or in response to valid
+      requests by public authorities (e.g. a court or government agency).
+    </p>
+
+    <h2>Security</h2>
+
+    <p>
+      Access to data is enforced by row-level security in the database, so a
+      person can only read what their relationships permit. Traffic between the
+      Application and Our servers is encrypted in transit. However, no method of
+      electronic storage or transmission is 100% secure and We cannot guarantee
+      absolute security.
+    </p>
+
+    <h2>Children's Privacy</h2>
+
+    <p>
+      The Service is not directed at children under 13, and We do not knowingly
+      collect Personal Data from them. If You are a parent or guardian and
+      believe Your child has provided Us with Personal Data, please contact Us
+      and We will take steps to remove it.
+    </p>
+
+    <h2>Changes to This Privacy Policy</h2>
+
+    <p>
+      We may update Our Privacy Policy from time to time. We will notify You of
+      any changes by posting the new Privacy Policy on this page and updating
+      the "Last updated" date. You are advised to review this Privacy Policy
+      periodically for any changes. Changes are effective when posted on this
+      page.
+    </p>
+
+    <h2>Contact Us</h2>
+
+    <p>
+      If you have any questions about this Privacy Policy, You can contact us:
+    </p>
+
+    <ul>
+      <li>
+        By email:
+        <a href="mailto:wynyardgrovelabs@gmail.com"
+          >wynyardgrovelabs@gmail.com</a
+        >
+      </li>
+    </ul>
+  </body>
+</html>
